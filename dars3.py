@@ -381,9 +381,6 @@ def menu():
         elif choice == "13":
 
             break
-
-
-# ----------------- RUN -----------------
 menu()
 
 
